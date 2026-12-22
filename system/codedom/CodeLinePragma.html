@@ -433,7 +433,9 @@ extends <a href="../../org/mases/jcobridge/netreflection/NetObject.html" title="
 <h4>CodeLinePragma</h4>
 <pre>public&nbsp;CodeLinePragma(java.lang.String&nbsp;fileName,
                       int&nbsp;lineNumber)
-               throws java.lang.Throwable</pre>
+               throws java.lang.Throwable,
+                      <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                      <a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
 <div class="block">Initializes a new instance by invoking the .NET constructor.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
@@ -441,6 +443,8 @@ extends <a href="../../org/mases/jcobridge/netreflection/NetObject.html" title="
 <dd><code>lineNumber</code> - the argument of type <code>int</code></dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the .NET constructor fails</dd>
+<dd><code><a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="https://learn.microsoft.com/dotnet/api/System.CodeDom.CodeLinePragma.-ctor" target="_top">.NET documentation</a></dd>
 </dl>
@@ -480,13 +484,17 @@ extends <a href="../../org/mases/jcobridge/netreflection/NetObject.html" title="
 <li class="blockList">
 <h4>getFileName</h4>
 <pre>public&nbsp;java.lang.String&nbsp;getFileName()
-                             throws java.lang.Throwable</pre>
+                             throws java.lang.Throwable,
+                                    <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                                    <a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
 <div class="block">Gets the value of the .NET property FileName.</div>
 <dl>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>the value of the property</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="https://learn.microsoft.com/dotnet/api/System.CodeDom.CodeLinePragma.FileName" target="_top">.NET documentation</a></dd>
 </dl>
@@ -613,13 +621,17 @@ extends <a href="../../org/mases/jcobridge/netreflection/NetObject.html" title="
 <li class="blockList">
 <h4>setFileName</h4>
 <pre>public&nbsp;void&nbsp;setFileName(java.lang.String&nbsp;FileName)
-                 throws java.lang.Throwable</pre>
+                 throws java.lang.Throwable,
+                        <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                        <a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
 <div class="block">Sets the value of the .NET property FileName.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>FileName</code> - the new value of the property</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="https://learn.microsoft.com/dotnet/api/System.CodeDom.CodeLinePragma.FileName" target="_top">.NET documentation</a></dd>
 </dl>
