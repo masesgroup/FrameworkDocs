@@ -230,21 +230,21 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 <td class="colOne"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Quaternion--">Quaternion</a></span>()</code>&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<td class="colOne"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Quaternion-float-float-float-float-">Quaternion</a></span>(float&nbsp;x,
+          float&nbsp;y,
+          float&nbsp;z,
+          float&nbsp;w)</code>
+<div class="block">Initializes a new instance by invoking the .NET constructor.</div>
+</td>
+</tr>
+<tr class="altColor">
 <td class="colOne"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Quaternion-java.lang.Object-">Quaternion</a></span>(java.lang.Object&nbsp;instance)</code>
 <div class="block">Internal constructor.</div>
 </td>
 </tr>
-<tr class="altColor">
-<td class="colOne"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Quaternion-system.Single-system.Single-system.Single-system.Single-">Quaternion</a></span>(<a href="../../system/Single.html" title="class in system">Single</a>&nbsp;x,
-          <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;y,
-          <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;z,
-          <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;w)</code>
-<div class="block">Initializes a new instance by invoking the .NET constructor.</div>
-</td>
-</tr>
 <tr class="rowColor">
-<td class="colOne"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Quaternion-system.numerics.Vector3-system.Single-">Quaternion</a></span>(<a href="../../system/numerics/Vector3.html" title="class in system.numerics">Vector3</a>&nbsp;vectorPart,
-          <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;scalarPart)</code>
+<td class="colOne"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Quaternion-system.numerics.Vector3-float-">Quaternion</a></span>(<a href="../../system/numerics/Vector3.html" title="class in system.numerics">Vector3</a>&nbsp;vectorPart,
+          float&nbsp;scalarPart)</code>
 <div class="block">Initializes a new instance by invoking the .NET constructor.</div>
 </td>
 </tr>
@@ -291,8 +291,8 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 </tr>
 <tr id="i4" class="altColor">
 <td class="colFirst"><code>static <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a></code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#CreateFromAxisAngle-system.numerics.Vector3-system.Single-">CreateFromAxisAngle</a></span>(<a href="../../system/numerics/Vector3.html" title="class in system.numerics">Vector3</a>&nbsp;axis,
-                   <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;angle)</code>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#CreateFromAxisAngle-system.numerics.Vector3-float-">CreateFromAxisAngle</a></span>(<a href="../../system/numerics/Vector3.html" title="class in system.numerics">Vector3</a>&nbsp;axis,
+                   float&nbsp;angle)</code>
 <div class="block">Invokes the .NET member CreateFromAxisAngle.</div>
 </td>
 </tr>
@@ -304,9 +304,9 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 </tr>
 <tr id="i6" class="altColor">
 <td class="colFirst"><code>static <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a></code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#CreateFromYawPitchRoll-system.Single-system.Single-system.Single-">CreateFromYawPitchRoll</a></span>(<a href="../../system/Single.html" title="class in system">Single</a>&nbsp;yaw,
-                      <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;pitch,
-                      <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;roll)</code>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#CreateFromYawPitchRoll-float-float-float-">CreateFromYawPitchRoll</a></span>(float&nbsp;yaw,
+                      float&nbsp;pitch,
+                      float&nbsp;roll)</code>
 <div class="block">Invokes the .NET member CreateFromYawPitchRoll.</div>
 </td>
 </tr>
@@ -318,7 +318,7 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 </td>
 </tr>
 <tr id="i8" class="altColor">
-<td class="colFirst"><code>static <a href="../../system/Single.html" title="class in system">Single</a></code></td>
+<td class="colFirst"><code>static float</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Dot-system.numerics.Quaternion-system.numerics.Quaternion-">Dot</a></span>(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion1,
    <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion2)</code>
 <div class="block">Invokes the .NET member Dot.</div>
@@ -379,36 +379,36 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 </td>
 </tr>
 <tr id="i18" class="altColor">
-<td class="colFirst"><code><a href="../../system/Single.html" title="class in system">Single</a></code></td>
+<td class="colFirst"><code>float</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Length--">Length</a></span>()</code>
 <div class="block">Invokes the .NET member Length.</div>
 </td>
 </tr>
 <tr id="i19" class="rowColor">
-<td class="colFirst"><code><a href="../../system/Single.html" title="class in system">Single</a></code></td>
+<td class="colFirst"><code>float</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#LengthSquared--">LengthSquared</a></span>()</code>
 <div class="block">Invokes the .NET member LengthSquared.</div>
 </td>
 </tr>
 <tr id="i20" class="altColor">
 <td class="colFirst"><code>static <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a></code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Lerp-system.numerics.Quaternion-system.numerics.Quaternion-system.Single-">Lerp</a></span>(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion1,
+<td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Lerp-system.numerics.Quaternion-system.numerics.Quaternion-float-">Lerp</a></span>(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion1,
     <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion2,
-    <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;amount)</code>
+    float&nbsp;amount)</code>
 <div class="block">Invokes the .NET member Lerp.</div>
 </td>
 </tr>
 <tr id="i21" class="rowColor">
 <td class="colFirst"><code>static <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a></code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Multiply-system.numerics.Quaternion-system.numerics.Quaternion-">Multiply</a></span>(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;value1,
-        <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;value2)</code>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Multiply-system.numerics.Quaternion-float-">Multiply</a></span>(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;value1,
+        float&nbsp;value2)</code>
 <div class="block">Invokes the .NET member Multiply.</div>
 </td>
 </tr>
 <tr id="i22" class="altColor">
 <td class="colFirst"><code>static <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a></code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Multiply-system.numerics.Quaternion-system.Single-">Multiply</a></span>(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;value1,
-        <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;value2)</code>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Multiply-system.numerics.Quaternion-system.numerics.Quaternion-">Multiply</a></span>(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;value1,
+        <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;value2)</code>
 <div class="block">Invokes the .NET member Multiply.</div>
 </td>
 </tr>
@@ -432,9 +432,9 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 </tr>
 <tr id="i26" class="altColor">
 <td class="colFirst"><code>static <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a></code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Slerp-system.numerics.Quaternion-system.numerics.Quaternion-system.Single-">Slerp</a></span>(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion1,
+<td class="colLast"><code><span class="memberNameLink"><a href="../../system/numerics/Quaternion.html#Slerp-system.numerics.Quaternion-system.numerics.Quaternion-float-">Slerp</a></span>(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion1,
      <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion2,
-     <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;amount)</code>
+     float&nbsp;amount)</code>
 <div class="block">Invokes the .NET member Slerp.</div>
 </td>
 </tr>
@@ -548,6 +548,31 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 </dl>
 </li>
 </ul>
+<a name="Quaternion-float-float-float-float-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>Quaternion</h4>
+<pre>public&nbsp;Quaternion(float&nbsp;x,
+                  float&nbsp;y,
+                  float&nbsp;z,
+                  float&nbsp;w)
+           throws java.lang.Throwable</pre>
+<div class="block">Initializes a new instance by invoking the .NET constructor.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>x</code> - the argument of type <code>float</code></dd>
+<dd><code>y</code> - the argument of type <code>float</code></dd>
+<dd><code>z</code> - the argument of type <code>float</code></dd>
+<dd><code>w</code> - the argument of type <code>float</code></dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the .NET constructor fails</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Quaternion.-ctor" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
 <a name="Quaternion-java.lang.Object-">
 <!--   -->
 </a>
@@ -565,45 +590,20 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 </dl>
 </li>
 </ul>
-<a name="Quaternion-system.Single-system.Single-system.Single-system.Single-">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>Quaternion</h4>
-<pre>public&nbsp;Quaternion(<a href="../../system/Single.html" title="class in system">Single</a>&nbsp;x,
-                  <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;y,
-                  <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;z,
-                  <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;w)
-           throws java.lang.Throwable</pre>
-<div class="block">Initializes a new instance by invoking the .NET constructor.</div>
-<dl>
-<dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>x</code> - the argument of type <code>Single</code></dd>
-<dd><code>y</code> - the argument of type <code>Single</code></dd>
-<dd><code>z</code> - the argument of type <code>Single</code></dd>
-<dd><code>w</code> - the argument of type <code>Single</code></dd>
-<dt><span class="throwsLabel">Throws:</span></dt>
-<dd><code>java.lang.Throwable</code> - if the .NET constructor fails</dd>
-<dt><span class="seeLabel">See Also:</span></dt>
-<dd><a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Quaternion.-ctor" target="_top">.NET documentation</a></dd>
-</dl>
-</li>
-</ul>
-<a name="Quaternion-system.numerics.Vector3-system.Single-">
+<a name="Quaternion-system.numerics.Vector3-float-">
 <!--   -->
 </a>
 <ul class="blockListLast">
 <li class="blockList">
 <h4>Quaternion</h4>
 <pre>public&nbsp;Quaternion(<a href="../../system/numerics/Vector3.html" title="class in system.numerics">Vector3</a>&nbsp;vectorPart,
-                  <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;scalarPart)
+                  float&nbsp;scalarPart)
            throws java.lang.Throwable</pre>
 <div class="block">Initializes a new instance by invoking the .NET constructor.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>vectorPart</code> - the argument of type <code>Vector3</code></dd>
-<dd><code>scalarPart</code> - the argument of type <code>Single</code></dd>
+<dd><code>scalarPart</code> - the argument of type <code>float</code></dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the .NET constructor fails</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
@@ -705,20 +705,20 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 </dl>
 </li>
 </ul>
-<a name="CreateFromAxisAngle-system.numerics.Vector3-system.Single-">
+<a name="CreateFromAxisAngle-system.numerics.Vector3-float-">
 <!--   -->
 </a>
 <ul class="blockList">
 <li class="blockList">
 <h4>CreateFromAxisAngle</h4>
 <pre>public static&nbsp;<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;CreateFromAxisAngle(<a href="../../system/numerics/Vector3.html" title="class in system.numerics">Vector3</a>&nbsp;axis,
-                                             <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;angle)
+                                             float&nbsp;angle)
                                       throws java.lang.Throwable</pre>
 <div class="block">Invokes the .NET member CreateFromAxisAngle.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>axis</code> - the argument of type <code>Vector3</code></dd>
-<dd><code>angle</code> - the argument of type <code>Single</code></dd>
+<dd><code>angle</code> - the argument of type <code>float</code></dd>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>the value returned by the .NET member</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
@@ -749,22 +749,22 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 </dl>
 </li>
 </ul>
-<a name="CreateFromYawPitchRoll-system.Single-system.Single-system.Single-">
+<a name="CreateFromYawPitchRoll-float-float-float-">
 <!--   -->
 </a>
 <ul class="blockList">
 <li class="blockList">
 <h4>CreateFromYawPitchRoll</h4>
-<pre>public static&nbsp;<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;CreateFromYawPitchRoll(<a href="../../system/Single.html" title="class in system">Single</a>&nbsp;yaw,
-                                                <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;pitch,
-                                                <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;roll)
+<pre>public static&nbsp;<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;CreateFromYawPitchRoll(float&nbsp;yaw,
+                                                float&nbsp;pitch,
+                                                float&nbsp;roll)
                                          throws java.lang.Throwable</pre>
 <div class="block">Invokes the .NET member CreateFromYawPitchRoll.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>yaw</code> - the argument of type <code>Single</code></dd>
-<dd><code>pitch</code> - the argument of type <code>Single</code></dd>
-<dd><code>roll</code> - the argument of type <code>Single</code></dd>
+<dd><code>yaw</code> - the argument of type <code>float</code></dd>
+<dd><code>pitch</code> - the argument of type <code>float</code></dd>
+<dd><code>roll</code> - the argument of type <code>float</code></dd>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>the value returned by the .NET member</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
@@ -803,9 +803,9 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 <ul class="blockList">
 <li class="blockList">
 <h4>Dot</h4>
-<pre>public static&nbsp;<a href="../../system/Single.html" title="class in system">Single</a>&nbsp;Dot(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion1,
-                         <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion2)
-                  throws java.lang.Throwable</pre>
+<pre>public static&nbsp;float&nbsp;Dot(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion1,
+                        <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion2)
+                 throws java.lang.Throwable</pre>
 <div class="block">Invokes the .NET member Dot.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
@@ -1001,8 +1001,8 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 <ul class="blockList">
 <li class="blockList">
 <h4>Length</h4>
-<pre>public&nbsp;<a href="../../system/Single.html" title="class in system">Single</a>&nbsp;Length()
-              throws java.lang.Throwable</pre>
+<pre>public&nbsp;float&nbsp;Length()
+             throws java.lang.Throwable</pre>
 <div class="block">Invokes the .NET member Length.</div>
 <dl>
 <dt><span class="returnLabel">Returns:</span></dt>
@@ -1020,8 +1020,8 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 <ul class="blockList">
 <li class="blockList">
 <h4>LengthSquared</h4>
-<pre>public&nbsp;<a href="../../system/Single.html" title="class in system">Single</a>&nbsp;LengthSquared()
-                     throws java.lang.Throwable</pre>
+<pre>public&nbsp;float&nbsp;LengthSquared()
+                    throws java.lang.Throwable</pre>
 <div class="block">Invokes the .NET member LengthSquared.</div>
 <dl>
 <dt><span class="returnLabel">Returns:</span></dt>
@@ -1033,7 +1033,7 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 </dl>
 </li>
 </ul>
-<a name="Lerp-system.numerics.Quaternion-system.numerics.Quaternion-system.Single-">
+<a name="Lerp-system.numerics.Quaternion-system.numerics.Quaternion-float-">
 <!--   -->
 </a>
 <ul class="blockList">
@@ -1041,20 +1041,43 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 <h4>Lerp</h4>
 <pre>public static&nbsp;<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;Lerp(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion1,
                               <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion2,
-                              <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;amount)
+                              float&nbsp;amount)
                        throws java.lang.Throwable</pre>
 <div class="block">Invokes the .NET member Lerp.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>quaternion1</code> - the argument of type <code>Quaternion</code></dd>
 <dd><code>quaternion2</code> - the argument of type <code>Quaternion</code></dd>
-<dd><code>amount</code> - the argument of type <code>Single</code></dd>
+<dd><code>amount</code> - the argument of type <code>float</code></dd>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>the value returned by the .NET member</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Quaternion.Lerp" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="Multiply-system.numerics.Quaternion-float-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>Multiply</h4>
+<pre>public static&nbsp;<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;Multiply(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;value1,
+                                  float&nbsp;value2)
+                           throws java.lang.Throwable</pre>
+<div class="block">Invokes the .NET member Multiply.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>value1</code> - the argument of type <code>Quaternion</code></dd>
+<dd><code>value2</code> - the argument of type <code>float</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Quaternion.Multiply" target="_top">.NET documentation</a></dd>
 </dl>
 </li>
 </ul>
@@ -1072,29 +1095,6 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>value1</code> - the argument of type <code>Quaternion</code></dd>
 <dd><code>value2</code> - the argument of type <code>Quaternion</code></dd>
-<dt><span class="returnLabel">Returns:</span></dt>
-<dd>the value returned by the .NET member</dd>
-<dt><span class="throwsLabel">Throws:</span></dt>
-<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
-<dt><span class="seeLabel">See Also:</span></dt>
-<dd><a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Quaternion.Multiply" target="_top">.NET documentation</a></dd>
-</dl>
-</li>
-</ul>
-<a name="Multiply-system.numerics.Quaternion-system.Single-">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>Multiply</h4>
-<pre>public static&nbsp;<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;Multiply(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;value1,
-                                  <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;value2)
-                           throws java.lang.Throwable</pre>
-<div class="block">Invokes the .NET member Multiply.</div>
-<dl>
-<dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>value1</code> - the argument of type <code>Quaternion</code></dd>
-<dd><code>value2</code> - the argument of type <code>Single</code></dd>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>the value returned by the .NET member</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
@@ -1163,7 +1163,7 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 </dl>
 </li>
 </ul>
-<a name="Slerp-system.numerics.Quaternion-system.numerics.Quaternion-system.Single-">
+<a name="Slerp-system.numerics.Quaternion-system.numerics.Quaternion-float-">
 <!--   -->
 </a>
 <ul class="blockList">
@@ -1171,14 +1171,14 @@ extends <a href="../../system/ValueType.html" title="class in system">ValueType<
 <h4>Slerp</h4>
 <pre>public static&nbsp;<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;Slerp(<a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion1,
                                <a href="../../system/numerics/Quaternion.html" title="class in system.numerics">Quaternion</a>&nbsp;quaternion2,
-                               <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;amount)
+                               float&nbsp;amount)
                         throws java.lang.Throwable</pre>
 <div class="block">Invokes the .NET member Slerp.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>quaternion1</code> - the argument of type <code>Quaternion</code></dd>
 <dd><code>quaternion2</code> - the argument of type <code>Quaternion</code></dd>
-<dd><code>amount</code> - the argument of type <code>Single</code></dd>
+<dd><code>amount</code> - the argument of type <code>float</code></dd>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>the value returned by the .NET member</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
